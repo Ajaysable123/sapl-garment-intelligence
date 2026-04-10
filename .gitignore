@@ -1,0 +1,51 @@
+# ── Secrets — NEVER commit ────────────────────────────────────────────────────
+**/.env
+**/.env.*
+.env
+.env.*
+!backend/.env.example
+
+# ── Excluded per project owner request ───────────────────────────────────────
+backend/.venv/
+logs.txt
+plans/
+Status.md
+Solution.MD
+
+# ── AgentKit internal files ───────────────────────────────────────────────────
+**/.agentkit/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+*.so
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── Scratch / test images at root ─────────────────────────────────────────────
+image.png
+image\ copy.png
+"image copy.png"
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
